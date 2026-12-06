@@ -8,7 +8,7 @@ Made for C346 CA1 at Republic Polytechnic.
 
 | Home | Add Food | Edit Food | Total Calories |
 |---|---|---|---|
-| ![Home](screenshots/home.png) | ![Add Food](screenshots/add.png) | ![Edit Food](screenshots/edit.png) | ![Total](screenshots/total.png) |
+| ![Home](Screenshots/home.png) | ![Add Food](Screenshots/add.png) | ![Edit Food](Screenshots/edit.png) | ![Total](Screenshots/total.png) |
 
 ## Features
 
